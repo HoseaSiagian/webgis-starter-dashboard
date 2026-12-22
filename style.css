@@ -23,9 +23,9 @@ body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: 
 #peta { height: 420px; }
 .legenda { margin: 0; padding: 8px 12px; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .butir { white-space: nowrap; }
-.simbol .simbol { display:inline-block; width: 12px; height: 12px; border-radius: 0; transform: rotate(45deg); vertical-align: -1px; }
+.simbol { display:inline-block; width: 12px; height: 12px; border-radius: 0; transform: rotate(45deg); vertical-align: -1px; }
 .simbol-isi { background: #d95f02; }
-.simbol-kota { background: #7570b3; }
+.simbol-kota { background: #7570b3; border-radius: 0; transform: rotate(45deg); }
 .simbol-nol { background: #fff; border: 2px solid #7570b3; }
 .simbol-kosong { border: 2px dashed #666666; }
 .wadah-grafik { position: relative; height: 360px; }
